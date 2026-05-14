@@ -1,0 +1,9 @@
+Overall flow
+
+1. main.py starts the program.
+2. It calls train_model() from src/train.py.
+3. train.py loads the dataset through src/data.py.
+4. data.py reads images from your PlantVillage folder and splits them into training and validation sets.
+5. src/model.py builds the EfficientNetB0-based model.
+6. train.py trains the model, fine-tunes it, and saves the final .keras file.
+
